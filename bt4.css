@@ -1,0 +1,89 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  height: 100vh;
+}
+.header {
+  height: 100px;
+  background-color: #4caf50;
+}
+.header-title {
+  padding-top: 20px;
+  text-align: center;
+  color: #fff;
+  font-size: 20px;
+}
+.header-list {
+  display: flex;
+  margin-top: 12px;
+  align-items: center;
+  justify-content: center;
+  list-style-type: none;
+  gap: 30px;
+}
+.header-list a {
+  color: blue;
+}
+.main {
+  display: flex;
+  padding: 20px;
+  gap: 30px;
+}
+.sidebar {
+  width: 250px;
+  height: 530px;
+  border: 1px solid gray;
+  padding: 10px;
+}
+.sidebar-list {
+  padding: 15px;
+}
+.sidebar-list a {
+  color: blue;
+}
+.container {
+  width: 100%;
+}
+.content {
+  margin-top: 15px;
+}
+.content-heading {
+  margin-bottom: 10px;
+}
+.content-img {
+  margin-top: 10px;
+}
+.title {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.content-heading-1 {
+  margin-top: 15px;
+}
+.content-img-1 {
+  margin-top: 15px;
+  width: 300px;
+}
+.title-1 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.rows {
+  margin-top: 15px;
+  width: 100%;
+  border: 1px solid rgb(219, 214, 214);
+}
+.blog-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 15px;
+  background-color: black;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
